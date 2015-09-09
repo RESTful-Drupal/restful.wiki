@@ -6,4 +6,4 @@ Welcome to the RESTful wiki!
 
 ## Edge cases
 
-* working with "old-school" modules that directly add data to an entity e.g. in node_load? [Use a `callback`](Callback)
+* working with "old-school" modules that directly add data to an entity e.g. in node_load? [Use a `callback`](When a property isn't available)
