@@ -8,6 +8,17 @@
   By Ed Hollinghurst  
   http://www.edhollinghurst.com/blog/getting-started-with-restful.html
 
+#### Videos
+
+* **RESTful session from DrupalCon Barcelona 2015**  
+  https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZvHTOQtoFEIbflt3wraypkC
+
+#### Sample code
+
+* **Todo adaptation**  
+  Adaptation of TodoMVC Angular to work with Drupal RESTful backend.  
+  https://github.com/Gizra/todo_restful
+
 #### Further reading / listening
 
 * **Drupalize.me podcast about the RESTful module**  
