@@ -8,9 +8,10 @@
   By Ed Hollinghurst  
   http://www.edhollinghurst.com/blog/getting-started-with-restful.html
 
-#### Videos
+#### Videos / presentations
 
 * **RESTful session from DrupalCon Barcelona 2015**  
+  https://events.drupal.org/barcelona2015/sessions/expose-drupal-restful  
   https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZvHTOQtoFEIbflt3wraypkC
 
 #### Sample code
