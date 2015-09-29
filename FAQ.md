@@ -6,6 +6,8 @@ There are no plans to integrate views. If your use case is simple enough, probab
 
 The biggest differences are: using the D8 plugins that are backported using the Plug module, and a new architecture with a clear separation. Hopefully the new architecture will empower small contrib modules.
 
+The Plug module is a dependency of 2.x. We are swapping CTools for Plug as a dependency.
+
 ### When will 2.x be ready?
 
 (as at 16 September 2015) That's hard to say, we've been making great progress lately but I don't think that it's as stable as 1.x if you use the full CRUD.
@@ -17,6 +19,8 @@ The biggest differences are: using the D8 plugins that are backported using the 
 ### Will there be an upgrade path between 1.x and 2.x? How do you see users handling a switch from 1.x to 2.x?
 
 It's not automatic, since this are not records in the database but plugin files. Changing from one to another is going to be very straight forward 90% of time.
+
+You will need to manually transform your resources. See how the examples from 1.x got transformed; they should be the exact same example in 2.x.
 
 ### What are the similarities does this module have to what is in Drupal 8 core?
 
