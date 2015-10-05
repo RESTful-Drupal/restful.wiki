@@ -4,10 +4,30 @@ Welcome to the RESTful wiki!
 
 * [Tutorials & blog posts](Tutorials & blog posts)
 
+## Endpoints provided out-of-the-box
+The RESTful modules provide the following endpoints. Some of these can be enabled or disabled in your Drupal site's config at `admin/config/services/restful`
+
+URL | Description
+:------------- | :-------------
+[api](api-discovery) | API discovery
+[api/v1.0/role-name](content-per-role) | Content per role
+[api/v1.0/users](user-entity) | export the "User" entity
+[api/v1.0/login](login) | login a user and return a JSON along with the authentication cookie
+[api/file-upload](file-upload) | file upload wrapped with RESTful
+[api/session/token](session-token) | Export the CSRF token unique for each user
+[api/v1.0/variables](variables) | Expose site variables to the REST API
+[api/v1.0/tags](tags) | Export taxonomy terms
+[api/v1.0/watchdog](watchdog) | Expose watchdog entries to the REST API
+[api/v1.0/node_user](node_user) | Expose the content along with the author name
+
+## Creating custom endpoints
+
+@todo
+
 ## Edge cases
 
 * working with "old-school" modules that directly add data to an entity (e.g. in node_load)? Read what do to [when a property isn't available](When a property isn't available).
 
 ## Frequently asked questions
 
-Read the [FAQ](faq)
+See the [FAQ](faq) section.
