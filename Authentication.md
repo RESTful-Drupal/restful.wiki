@@ -1,3 +1,7 @@
+There are two authentication methods possible using RESTful; cookie-based, or token-based. Which you choose depends on a number of factors. For example, the cookies authentication will only work if your client will be served from the same domain as Drupal is running on.
+
+If your client is fully-decoupled (e.g. served from a different domain, or running as an app on a device), you will need to use token-based authentication. You must then consider the security implications of storing this token on the device. For example, it may not be wise to store this token in a browser's local storage.
+
 ## Using login endpoint, with cookies
 
 You will need to have Drupal give you an authentication cookie either by manually logging in to your Drupal site, or via the `api/v1.0/login` endpoint ([see more](login)).
