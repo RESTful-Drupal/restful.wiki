@@ -14,4 +14,6 @@ The RESTful project comes with the optional **RESTful token authentication** mod
 
 The endpoint for this is `api/login-token` ([read more](token-auth)).
 
+Once your client has obtained the authentication token, it can send that back with each request, so that Drupal knows the request is from the authenticated user.
+
 Example written in Angular: https://github.com/Gizra/angular-restful-auth
