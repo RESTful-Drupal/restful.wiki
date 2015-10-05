@@ -23,6 +23,8 @@ URL | Description
 [api/v1.0/tags](tags) | Export taxonomy terms
 [api/v1.0/watchdog](watchdog) | Expose watchdog entries to the REST API
 [api/v1.0/node_user](node_user) | Expose the content along with the author name
+[api/login-token](token-auth) | Authenticate a REST call using a token
+[api/refresh-token](refresh-token-auth) | Refresh the authentication token
 
 ## Creating custom endpoints
 
