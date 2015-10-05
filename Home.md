@@ -7,7 +7,7 @@ Welcome to the RESTful wiki!
 ## Common scenarios & recipes
 
 * [Authenticating](Authentication) to Drupal via REST
-* requesting the [current user]() information
+* requesting the [current user](users-me) information
 
 ## Endpoints provided out-of-the-box
 The RESTful modules provide the following endpoints. Some of these can be enabled or disabled in your Drupal site's config at `admin/config/services/restful`
