@@ -1,4 +1,4 @@
-It might sometimes be necessary to retrieve information about the currently authenticated user. This can be achieved by extending the `users` resource to respond to the special ID `me`. This will allow requests to `api/v1.1/users/me` (or `api/users/me` if you have no later API version of the `users` resource.)
+It might sometimes be necessary to retrieve information about the currently authenticated user. This is not provided by RESTful out-of-the-box, but can be achieved by extending the `users` resource to respond to the special ID `me`. This will allow requests to `api/v1.1/users/me` (or `api/users/me` if you have no later API version of the `users` resource.)
 
 
 Note that since RESTful does not actually log a user in but rather authenticates each individual request, there's no "state of being logged in".
