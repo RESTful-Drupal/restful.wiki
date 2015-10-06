@@ -1,3 +1,5 @@
+For a full example app which uses Backbone.Marionette to connect to a RESTful Drupal instance, check out [todo_restful](https://github.com/infiniteluke/todo_restful).
+
 ## Implement model.parse()
 
 RESTful.module responses contain a `data` element, which contains the model data. Backbone.js by default assumes the entire response will be the model data, so your models will need to implement the `parse()` method, to give Backbone just the response's `data` element.
@@ -31,7 +33,10 @@ var User = Backbone.Model.extend({
 
   // Modify the response that RESTful.module gives us.
   parse: function(response, options) {
-    return response.data;
+    if (response.data) {
+        return response.data[0];
+    }
+    return response;
   },
 
 });
