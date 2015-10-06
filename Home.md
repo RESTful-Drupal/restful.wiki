@@ -8,6 +8,7 @@ Welcome to the RESTful wiki!
 
 * [Authenticating](Authentication) to Drupal via REST
 * requesting the [current user](Obtaining-the-current-user) information
+* [usage with Backbone.js](Usage-with-Backbonejs)
 
 ## Endpoints provided out-of-the-box
 The RESTful modules provide the following endpoints. Some of these can be enabled or disabled in your Drupal site's config at `admin/config/services/restful`
