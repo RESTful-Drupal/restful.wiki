@@ -3,7 +3,7 @@ It might sometimes be necessary to retrieve information about the currently auth
 
 Note that since RESTful does not actually log a user in but rather authenticates each individual request, there's no "state of being logged in".
 
-To do this, we will create version 1.1 of the user resource.
+To implement the `/me` special case, we will create version 1.1 of the user resource.
 
 * copy `restful/plugins/restful/user/user/1.0/*` to `mymodule/plugins/restful/user/user/1.1`
 * rename the two files to `RestfulEntityUser__1_1.class.php` and `users__1_1.inc`
