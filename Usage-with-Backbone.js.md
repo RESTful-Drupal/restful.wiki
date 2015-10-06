@@ -1,4 +1,4 @@
-## Some hints for consuming from Backbone.js
+## Implement model.parse()
 
 RESTful.module responses contain a `data` element, which contains the model data. Backbone.js by default assumes the entire response will be the model data, so your models will need to implement the `parse()` method, to give Backbone just the response's `data` element.
 
