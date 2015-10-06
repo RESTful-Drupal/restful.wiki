@@ -16,9 +16,13 @@
 
 #### Sample code
 
-* **Todo adaptation**  
-  Adaptation of TodoMVC Angular to work with Drupal RESTful backend.  
+* **Todo implementation in Angular.js**  
+  Adaptation of [TodoMVC](http://todomvc.com/) using Angular to work with a Drupal RESTful backend.  
   https://github.com/Gizra/todo_restful
+
+* **Todo implementation in Backbone.Marionette**  
+  Adaptation of [TodoMVC](http://todomvc.com/) using Backbone.Marionette to work with a Drupal RESTful backend.  
+  https://github.com/infiniteluke/todo_restful
 
 #### Further reading / listening
 
