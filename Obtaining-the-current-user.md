@@ -5,7 +5,7 @@ Note that since RESTful does not actually log a user in but rather authenticates
 
 To implement the `/me` special case, we will create version 1.1 of the user resource.
 
-* copy `restful/plugins/restful/user/user/1.0/*` to `mymodule/plugins/restful/user/user/1.1`
+* copy `restful/plugins/restful/user/user/1.0/*` to `mymodule/plugins/restful/user/user/1.1/*`
 * rename the two files to `RestfulEntityUser__1_1.class.php` and `users__1_1.inc`
 * edit `users__1_1.inc` and modify the `class` and add major and minor version keys as follows:
 
