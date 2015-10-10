@@ -11,7 +11,7 @@ Welcome to the RESTful wiki!
 * [usage with Backbone.js](Usage-with-Backbone.js)
 
 ## Endpoints provided out-of-the-box
-The RESTful modules provide the following endpoints. Some of these can be enabled or disabled in your Drupal site's config at `admin/config/services/restful`
+The RESTful module and the RESTful example modules provide the following endpoints. Some of these can be enabled or disabled in your Drupal site's config at `admin/config/services/restful`
 
 URL | Description
 :------------- | :-------------
