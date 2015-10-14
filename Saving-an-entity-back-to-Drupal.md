@@ -23,6 +23,7 @@ jQuery.ajax({
 })
 .always(function() {
     /* ... */
+});
 ```
 
 The properties contained in the `data` element correspond with those you defined in your custom Drupal module's `publicFields()` function for this entity type.
