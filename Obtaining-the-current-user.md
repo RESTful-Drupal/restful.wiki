@@ -56,7 +56,7 @@ class RestfulEntityUser__1_1 extends RestfulEntityBaseUser {
 }
 ```
 
-Note that we cannot use `global $user;` since this user is authenticated only by RESTful. The `getAccount()` method is provided by RESTful so we can obtain the user object which was authenticated from the REST request.
+Note that we cannot use `global $user;` since this user may not have authenticated using cookie-based authentication, but rather one of the other auth methods provided by RESTful. The `getAccount()` method is provided by RESTful so we can obtain the user object which was authenticated from the REST request using any of the available authentication methods.
 
 If the user hasn't authenticated, an empty data array will be returned.
 
