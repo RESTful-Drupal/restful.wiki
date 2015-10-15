@@ -1,4 +1,4 @@
-The client must be authenticated.
+This endpoint returns all the Drupal variables (from the `variables` database table). The client must be authenticated. The value for one variable can be retrieved by adding the variable name to the end of the URL e.g. `http://dev1.marmaladesoul.com/3cw/api/v1.0/variables/admin_theme`
 
 ```js
 // Get Drupal variables
