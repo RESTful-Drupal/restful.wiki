@@ -1,5 +1,7 @@
 This endpoint returns all the Drupal variables (from the `variables` database table). The client must be authenticated. The value for one variable can be retrieved by adding the variable name to the end of the URL e.g. `http://dev1.marmaladesoul.com/3cw/api/v1.0/variables/admin_theme`
 
+###### SAMPLE REQUEST
+
 ```js
 // Get Drupal variables
 
@@ -17,4 +19,23 @@ jQuery.ajax({
 .always(function() {
     /* ... */
 });
+```
+
+###### SAMPLE RESPONSE
+
+For the URL: `http://mydrupalsite.com/en/api/v1.0/variables/admin_theme`
+
+```js
+{
+  "data": [
+    {
+      "variable_name": "admin_theme",
+      "variable_value": "seven"
+    }
+  ],
+  "self": {
+    "title": "Self",
+    "href": "http://mydrupalsite.com/en/api/v1.0/variables/admin_theme"
+  }
+}
 ```
