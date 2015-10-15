@@ -4,19 +4,6 @@ Welcome to the RESTful wiki!
 
 * [Tutorials & blog posts](Tutorials & blog posts)
 
-## Common scenarios & recipes
-
-#### Users
-* [Authenticating](Authentication) to Drupal via REST
-* requesting the [current user](Obtaining-the-current-user) information
-* [registering a new user](https://github.com/RESTful-Drupal/restful/issues/450#issuecomment-95833318)
-
-#### Entities
-* [saving an entity](Saving-an-entity-back-to-Drupal) back to Drupal
-
-#### Client-side Frameworks
-* [usage with Backbone.js](Usage-with-Backbone.js)
-
 ## Endpoints provided out-of-the-box
 The RESTful module and the RESTful example modules provide the following endpoints. Some of these can be enabled or disabled in your Drupal site's config at `admin/config/services/restful`
 
@@ -37,7 +24,20 @@ URL | Description
 
 ## Creating custom endpoints
 
-@todo
+* [defining your own RESTful plugin](Defining-your-own-RESTful-plugin)
+
+## Common scenarios & recipes
+
+#### Users
+* [Authenticating](Authentication) to Drupal via REST
+* requesting the [current user](Obtaining-the-current-user) information
+* [registering a new user](https://github.com/RESTful-Drupal/restful/issues/450#issuecomment-95833318)
+
+#### Entities
+* [saving an entity](Saving-an-entity-back-to-Drupal) back to Drupal
+
+#### Client-side Frameworks
+* [usage with Backbone.js](Usage-with-Backbone.js)
 
 ## Edge cases
 
