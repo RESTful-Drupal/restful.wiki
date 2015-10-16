@@ -1,13 +1,14 @@
-Problem:
+### Problem:
 
 You know the machine name of a term, but you do not know the term ID.  Currently, you can only filter on term ID
 
-Works
+**Works:**
 <code>[site]/api/v1.0/[resource-name]?filter[issues]=[tid]</code>
-Does Not Work
+
+**Does Not Work:**
 <code>[site]/api/v1.0/[resource-name]?filter[issues]=[term-name]</code>
 
-Background:
+### Background:
 
 You have a publication website.
 The publication website has issues, with a vocabulary name publication_issue
