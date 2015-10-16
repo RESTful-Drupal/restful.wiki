@@ -38,6 +38,7 @@ URL | Description
 
 #### Client-side Frameworks
 * [usage with Backbone.js](Usage-with-Backbone.js)
+* [usage with EmberJS](http://anthonygore.com/running-headless-drupal-7-javascript-application-framework/) (3-part series)
 
 ## Edge cases
 
