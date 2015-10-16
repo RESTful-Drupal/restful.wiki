@@ -6,7 +6,7 @@ You have a content type that you want to be display on specific pages.  You want
 <h3 id="summary-proposed-resolution">Proposed resolution</h3>
 Add a textarea field to your content type called visibility, with a machine name of `field_block_visibility`.
 
-<img src="/files/visibility_block_restful_recipe.png" alt="Visibility Block Textarea field" />
+<img src="http://i.imgur.com/B2MHDJd.png" alt="Visibility Block Textarea field" />
 
 Create or add to your endpoint the following code:
 
