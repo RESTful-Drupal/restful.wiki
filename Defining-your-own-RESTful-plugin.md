@@ -5,6 +5,7 @@ NOTE: if you need your endpoint to be protected by authentication, you must spec
 ```php
 $plugin = array(
   // ...
+  // Try to authenticate users with all available authentication types.
   'authentication_types' => TRUE,
 );
 ```
