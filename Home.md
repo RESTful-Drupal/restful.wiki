@@ -44,6 +44,7 @@ URL | Description
 ## Edge cases
 
 * working with "old-school" modules that directly add data to an entity (e.g. in node_load)? Read what do to [when a property isn't available](When a property isn't available).
+* [Using a different field for URL ID](Using-a-different-field-for-URL-ID)
 
 ## Frequently asked questions
 
