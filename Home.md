@@ -35,6 +35,7 @@ URL | Description
 
 #### Entities
 * [saving an entity](Saving-an-entity-back-to-Drupal) back to Drupal
+* using Drupal core's block visibility to [return entities visible at a specified path](Block-visibility)
 
 #### Client-side Frameworks
 * [usage with Backbone.js](Usage-with-Backbone.js)
