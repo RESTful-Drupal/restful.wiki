@@ -4,6 +4,23 @@ RESTful defines several endpoint kinds, for example **data-provider endpoints**,
 
 Your entity endpoint plugin will need to implement the method `publicFieldsInfo` which returns an array describing the fields you wish to make public.
 
+These fields are either Drupal fields, Drupal entity properties (such as nid, status, created etc) or completely arbitrary API fields that return anything you want. A simple example array for the latter would look like:
+
+```php
+$public_fields['myField'] = array(
+  'callback' => array($this, 'myFieldDataProviderCallbackWithALongName'),
+);
+```
+
+which will call the specified function on the resource class your publicFieldsInfo is defined in:
+
+```php
+protected function myFieldDataProviderCallbackWithALongName() {
+  return 'barry';
+}
+
+```
+
 This method is originally defined in the class `RestfulEntityBase`, and there you can find the following documentation about this array.
 
 - **"access_callbacks"**: An array of callbacks to determine if user has access
