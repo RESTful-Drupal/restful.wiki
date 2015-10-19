@@ -12,7 +12,7 @@ $public_fields['myField'] = array(
 );
 ```
 
-which will call the specified function on the resource class your publicFieldsInfo is defined in:
+which will call the specified function on the resource class your `publicFieldsInfo` is defined in:
 
 ```php
 protected function myFieldDataProviderCallbackWithALongName() {
@@ -21,7 +21,16 @@ protected function myFieldDataProviderCallbackWithALongName() {
 
 ```
 
-This method is originally defined in the class `RestfulEntityBase`, and there you can find the following documentation about this array.
+A more typical case would be returning a field or property of the entity you're exposing on this resource. The following example exposes the author user ID:
+
+```php
+$public_fields['uid'] = array(
+  'property' => 'author',
+  'sub_property' => 'uid',
+);
+```
+
+The `publicFieldsInfo` method is originally defined in the class `RestfulEntityBase`, and there you can find the following documentation about this array.
 
 - **"access_callbacks"**: An array of callbacks to determine if user has access
   to the property. Note that this callback is on top of the access provided by
