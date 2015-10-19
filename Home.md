@@ -25,6 +25,7 @@ URL | Description
 ## Creating custom endpoints
 
 * [defining your own RESTful plugin](Defining-your-own-RESTful-plugin)
+* [defining the public fields](Defining-the-public-fields)
 
 ## Common scenarios & recipes
 
