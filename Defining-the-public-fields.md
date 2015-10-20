@@ -41,7 +41,8 @@ The `publicFieldsInfo` method is originally defined in the class `RestfulEntityB
     "edit".
   - **public_field_name**: The name of the public field.
   - **property_wrapper**: The wrapped property.
-  - **wrapper**: The wrapped entity.
+  - **wrapper**: The wrapped entity.  
+
   The access callback must return `false` to allow access, or `true` to deny access.
 - **"property"**: The entity property (e.g. "title", "nid").
 - **"sub_property"**: A sub property name of a property to take from it the
