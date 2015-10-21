@@ -13,6 +13,7 @@
 * **RESTful session from DrupalCon Barcelona 2015**  
   https://events.drupal.org/barcelona2015/sessions/expose-drupal-restful  
   https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZvHTOQtoFEIbflt3wraypkC
+  https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5
 
 #### Sample code
 
