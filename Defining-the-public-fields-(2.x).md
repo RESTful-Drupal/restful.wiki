@@ -1,8 +1,8 @@
-RESTful defines several endpoint kinds, for example **data-provider endpoints**, **entity endpoints** and more. 
+RESTful defines several resource kinds through **data providers*, for example **db table resources**, **entity resources** and more. 
 
-**Entity endpoints** will usually want to provide **public fields**, which are the fields that the API makes available for requests to that endpoint.
+**Resources** will usually want to provide **public fields**, which are the fields that the API makes available for requests to that endpoint.
 
-Your entity endpoint plugin will need to implement the method `publicFieldsInfo` which returns an array describing the fields you wish to make public.
+Your resource plugin will need to implement the method `publicFields` which returns an array describing the fields you wish to make public.
 
 These fields are either Drupal fields, Drupal entity properties (such as nid, status, created etc) or completely arbitrary API fields that return anything you want. A simple example array for the latter would look like:
 
@@ -12,13 +12,12 @@ $public_fields['myField'] = array(
 );
 ```
 
-which will call the specified function on the resource class your `publicFieldsInfo` is defined in:
+which will call the specified function on the resource class your `publicFields` is defined in:
 
 ```php
-protected function myFieldDataProviderCallbackWithALongName() {
+public function myFieldDataProviderCallbackWithALongName() {
   return 'barry';
 }
-
 ```
 
 A more typical case would be returning a field or property of the entity you're exposing on this resource. The following example exposes the author user ID:
@@ -30,7 +29,7 @@ $public_fields['uid'] = array(
 );
 ```
 
-The `publicFieldsInfo` method is originally defined in the class `RestfulEntityBase`, and there you can find the following documentation about this array.
+The `publicFields` method is originally defined in the class `\Drupal\restful\Plugin\resource\Resource`, and there you can find the following documentation about this array.
 
 - **"access_callbacks"**: An array of callbacks to determine if user has access
   to the property. Note that this callback is on top of the access provided by
@@ -43,8 +42,10 @@ The `publicFieldsInfo` method is originally defined in the class `RestfulEntityB
   - **property_wrapper**: The wrapped property.
   - **wrapper**: The wrapped entity.  
 
-  Be careful! The access callback must return `false` to allow access, or `true` to deny access.
-- **"property"**: The entity property (e.g. "title", "nid").
+  The access callback must return `\Drupal\restful\Plugin\resource\Field\ResourceFieldBase::ACCESS_ALLOW`, `\Drupal\restful\Plugin\resource\Field\ResourceFieldBase::ACCESS_DENY` or `\Drupal\restful\Plugin\resource\Field\ResourceFieldBase::ACCESS_IGNORE`.
+- **"property"**: The entity property (e.g. "title", "nid"). Name of the
+  property as described in `hook_entity_property_info`. Field API fields get
+  this info by default, but you can declare your own.
 - **"sub_property"**: A sub property name of a property to take from it the
   content. This can be used for example on a text field with filtered text
   input format where we would need to do $wrapper->body->value->value().
@@ -66,30 +67,35 @@ The `publicFieldsInfo` method is originally defined in the class `RestfulEntityB
 - **"callback"**: A callable callback to get a computed value. The wrapped
   entity is passed as argument. Defaults To FALSE.
   The callback function receive as first argument the entity
-  EntityMetadataWrapper object.
+  EntityMetadataWrapper object. **CAUTION:** Computed values do not provide
+  free integration with _sorts_ and _filters_.
 - **"process_callbacks"**: An array of callbacks to perform on the returned
-  value, or an array with the object and method. Defaults To empty array.
+  value, or an array with the object and method. Defaults to an empty array.
+  When applying _filters_ and _sorts_ to any public field with process
+  callbacks, the original unprocessed value will be considered.
 - **"resource"**: This property can be assigned only to an entity reference
-  field. Array of restful resources keyed by the target bundle. For
-  example, if the field is referencing a node entity, with "Article" and
-  "Page" bundles, we are able to map those bundles to their related
-  resource. Items with bundles that were not explicitly set would be
-  ignored.
-  It is also possible to pass an array as the value, with:
+  field. An array as the value, with:
   - **"name"**: The resource name.
   - **"full_view"**: Determines if the referenced resource should be rendered,
   or just the referenced ID(s) to appear. Defaults to TRUE.
+  - **"majorVersion"**: The major version of the resource to use.
+  - **"minorVersion"**: The minor version of the resource to use.
 ```php
   array(
-    // Shorthand.
-    'article' => 'articles',
-    // Verbose
-    'page' => array(
-      'name' => 'pages',
-      'full_view' => FALSE,
-    ),
+    'name' => 'pages',
+    'fullView' => FALSE,
+    'majorVersion' => 2,
+    'minorVersion' => 1,
   );
 ```
-- **"create_or_update_passthrough"**: Determines if a public field that isn't
-  mapped to any property or field, may be passed upon create or update
-  of an entity. Defaults to FALSE.
+- **"methods"**: An array of HTTP methods allowed for this field. If a field
+  is write only, set this to:
+```php
+  'methods' => array(
+    \Drupal\restful\Http\RequestInterface::METHOD_POST,
+    \Drupal\restful\Http\RequestInterface::METHOD_PUT,
+    \Drupal\restful\Http\RequestInterface::METHOD_PATCH,
+  );
+```
+  If you want to disable a field without removing it –so it can be used
+  programatically–. You can set the _methods_ to an empty array.
