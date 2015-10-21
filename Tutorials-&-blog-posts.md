@@ -1,5 +1,8 @@
 #### Start here
 
+* **Building Modern APIs with RESTful**  
+  [Video Series](https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5)
+
 * **REST Easy**  
   REST and RESTful module tutorial series by Four Kitchens  
   http://fourword.fourkitchens.com/article/series/rest-easy
@@ -9,9 +12,6 @@
   http://www.edhollinghurst.com/blog/getting-started-with-restful.html
 
 #### Videos / presentations
-* **Building Modern APIs with RESTful**  
-  [Video Series](https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5)
-
 * **RESTful session from DrupalCon Barcelona 2015**  
   https://events.drupal.org/barcelona2015/sessions/expose-drupal-restful  
   https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZvHTOQtoFEIbflt3wraypkC
