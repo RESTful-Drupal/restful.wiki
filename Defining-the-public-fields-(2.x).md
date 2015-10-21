@@ -1,4 +1,4 @@
-RESTful defines several resource kinds through **data providers*, for example **db table resources**, **entity resources** and more. 
+RESTful defines several resource kinds through **data providers**, for example **db table resources**, **entity resources** and more. 
 
 **Resources** will usually want to provide **public fields**, which are the fields that the API makes available for requests to that endpoint.
 
