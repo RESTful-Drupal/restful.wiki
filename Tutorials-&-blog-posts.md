@@ -10,7 +10,7 @@
 
 #### Videos / presentations
 * **Building Modern APIs with RESTful**  
-  [https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5](Video Series).
+  [Video Series](https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5)
 
 * **RESTful session from DrupalCon Barcelona 2015**  
   https://events.drupal.org/barcelona2015/sessions/expose-drupal-restful  
