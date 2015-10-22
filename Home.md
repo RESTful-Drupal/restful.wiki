@@ -1,4 +1,4 @@
-Welcome to the RESTful wiki!
+Welcome to the RESTful v1.x wiki!
 
 ## Learning RESTful
 
