@@ -26,6 +26,7 @@ URL | Description
 
 * [defining your own RESTful plugin](1.-Defining-your-own-RESTful-plugin-(1.x))
 * [defining the public fields](2.-Defining-the-public-fields-(1.x))
+* [defining the available endpoint routes (URLs)]()
 
 ## Common scenarios & recipes
 
