@@ -31,7 +31,7 @@ URL | Description
 ## Common scenarios & recipes
 
 #### Users
-* [Authenticating](Authentication) to Drupal via REST
+* [Authenticating](3.-Authentication) to Drupal via REST
 * requesting the [current user](Obtaining-the-current-user) information
 * [registering a new user](https://github.com/RESTful-Drupal/restful/issues/450#issuecomment-95833318)
 
