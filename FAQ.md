@@ -8,6 +8,8 @@ The biggest differences are: using the D8 plugins that are backported using the 
 
 The Plug module is a dependency of 2.x. We are swapping CTools for Plug as a dependency.
 
+In addition 1.x only needs PHP 5.3.10 where 2.x requires at least 5.4.
+
 ### When will 2.x be ready?
 
 (as at 16 September 2015) That's hard to say, we've been making great progress lately but I don't think that it's as stable as 1.x if you use the full CRUD.
