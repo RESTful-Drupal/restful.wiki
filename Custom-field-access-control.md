@@ -19,11 +19,11 @@ Implementation:
 
 ```php
 public function fieldRoleAccess(\EntityMetadataWrapper $property_wrapper, $op, \EntityMetadataWrapper $wrapper) {
-  $user = $this->getUser();
-  if (is_allowed_role($user)) {
+  $account = $this->getUser();
+  if (is_allowed_role($account)) {
     return \RestfulInterface::ACCESS_GRANT;
   }
-  if (is_semi_trusted_role($user)) {
+  if (is_semi_trusted_role($account)) {
     return \RestfulInterface::ACCESS_UNK;
   }
   return \RestfulInterface::ACCESS_DENY;
