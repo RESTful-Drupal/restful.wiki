@@ -59,3 +59,36 @@ var Users = Backbone.Collection.extend({
 });
 
 ```
+
+## Add auth headers to every request
+
+You'll need to add headers to every request that needs to be authenticated. When using cookie auth, you'll want to add the `X-CSRF-Token` and when using token auth you'll need to add the `access_token`.
+
+This can neatly be achieved in Backbone using underscore's `_.wrap` method. For example:
+
+```js
+      // Make all our AJAX requests send the access_token in a header.
+      self.addAuthHeaders({
+        'X-CSRF-Token': self.get("X-CSRF-Token")
+      });
+```
+
+or
+
+```js
+      // Make all our AJAX requests send the access_token in a header.
+      self.addAuthHeaders({
+        'access_token': self.get("access_token")
+      });
+```
+
+and
+
+```js
+  addAuthHeaders: function(authHeaders) {
+    Backbone.ajax = _.wrap(Backbone.ajax, function(originalFunc, params) {
+       params.headers = _.extend({}, params.headers, authHeaders);
+       return originalFunc(params);
+    });
+  }
+```
