@@ -51,7 +51,7 @@ Say you have a URL alias of <code>http://[site]/issues/[term-name]</code> and yo
 
 ```
 
-This is dependant on having https://www.drupal.org/project/taxonomy_machine_name installed and enabled.
+This is dependent on having https://www.drupal.org/project/taxonomy_machine_name installed and enabled.
 
 If you have a url <code>http://[site]/issues/report-on-giving</code> then it returns the term with a machine name match of <code>report_on_giving</code>.
 
