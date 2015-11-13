@@ -9,7 +9,7 @@ Most of the time upgrading from 1.x to 2.x will imply four different actions:
 
 Most of the effort spent in the upgrade will happen in step three, but hopefully that will be easy to take.
 
-At any time during your upgrade use the example plugins to see how they were upgraded. You can open two different browser tabs, one with the `7.x-1.x` code in GitHub an the other with `7.x-2.x`. That will help you to make sense of the explanations in this docs.
+At any time during your upgrade use the example plugins to see how they were upgraded. You can open two different browser tabs, one with the `7.x-1.x` code in GitHub an the other with `7.x-2.x`. That will help you to make sense of the explanations in this docs. I went through the upgrade process in the _RESTful Search API_ module. I left [the branch](https://github.com/RESTful-Drupal/restful_search_api/tree/2.x-port) up there so you can follow this with that example. This upgrade is a good example of a complex upgrade (one with a custom data provider). In general you should have enough with the examples in the RESTful module.
 
 ### 1. From CTools to annotations
 RESTful 1.x and 2.x both use plugins to define the different resources. Plugins are just classes, that Drupal can discover, and that can be instantiated for you using a plugin manager. This principle has not changed from 1.x to 2.x, that means that you will still have a single plugin for every resource.
