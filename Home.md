@@ -1,8 +1,11 @@
-Welcome to the RESTful v1.x wiki!
+Welcome to the RESTful wiki!
 
 ## Learning RESTful
 
 * [Tutorials & blog posts](Tutorials & blog posts)
+
+## How to upgrade to RESTful 2.x
+You can read on how to upgrade to RESTful 2.x [here](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
 
 ## Endpoints provided out-of-the-box
 The RESTful module and the RESTful example modules provide the following endpoints. Some of these can be enabled or disabled in your Drupal site's config at `admin/config/services/restful`
