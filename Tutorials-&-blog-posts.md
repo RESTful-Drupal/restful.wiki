@@ -39,5 +39,5 @@
   http://anthonygore.com/running-headless-drupal-7-javascript-application-framework/  
   *tags: emberjs*
 
-* **How to setup Drupal RESTful caching**
+* **How to setup Drupal RESTful caching**  
   https://axelerant.com/how-to-set-up-drupal-restful-caching/
