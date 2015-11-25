@@ -1,16 +1,27 @@
-Most of the time upgrading from 1.x to 2.x will imply four different actions:
+Most of the time upgrading from 1.x to 2.x will imply five different actions:
 
-  1. Move the CTools plugin definition to an annotation.
-  2. Place your new class in the PSR-4 route.
-  3. Adapt your resource class to the new API.
-  4. API changes.
-  5. JSON API (not really a change).
+  1. Upgrade the Drupal module, and install v2's dependencies (plug, registry_autoload)
+  2. Move the CTools plugin definition to an annotation.
+  3. Place your new class in the PSR-4 route.
+  4. Adapt your resource class to the new API.
+  5. API changes.
+  6. JSON API (not really a change).
 
 Most of the effort spent in the upgrade will happen in step three, but hopefully that will be easy to take.
 
 At any time during your upgrade use the example plugins to see how they were upgraded. You can open two different browser tabs, one with the `7.x-1.x` code in GitHub an the other with `7.x-2.x`. That will help you to make sense of the explanations in this docs. I went through the upgrade process in the _RESTful Search API_ module. I left [the branch](https://github.com/RESTful-Drupal/restful_search_api/tree/2.x-port) up there so you can follow this with that example. This upgrade is a good example of a complex upgrade (one with a custom data provider). In general you should have enough with the examples in the RESTful module.
 
-## 1. From CTools to annotations
+## 1. Upgrade the Drupal module and install new dependencies
+
+Upgrading to RESTful v2 is as per standard Drupal practice. Note that v2 depends on a couple of other modules which you will also need to install.
+
+If you get database errors after upgrading to v2 (e.g. `DatabaseSchemaObjectExistsException: Table field_revision_refresh_token_reference already exists`) you may need to do the following:
+
+* disable and then **uninstall** the RESTful module(s).
+* directly in your database, delete the `field_data_refresh_token_reference` and `field_revision_refresh_token_reference` tables entirely (using, for example, phpMyAdmin, or Sequel Pro etc)
+* enable the RESTful module(s)
+
+## 2. From CTools to annotations
 RESTful 1.x and 2.x both use plugins to define the different resources. Plugins are just classes, that Drupal can discover, and that can be instantiated for you using a plugin manager. This principle has not changed from 1.x to 2.x, that means that you will still have a single plugin for every resource.
 
 Your plugin definition now will live along with your class implementation, instead of in a separate file, in what is called an [annotation](http://doctrine-common.readthedocs.org/en/latest/reference/annotations.html).
@@ -70,7 +81,7 @@ In RESTful 2.x there is no default values for your versions. The motivation for 
 
 This version introduces the concept of the data provider in the plugin definition. That means that all the options that control how to get the data from your backend, will probably live under the `dataProvider` key in your annotation. That includes the `entityType`, `bundles`, `range`, `idKey`, …
 
-## 2. Place your class in a PSR-4 route
+## 3. Place your class in a PSR-4 route
 RESTful 2.x no longer uses CTools for class discovery, it will use Registry Autoload (via the Plug dependency). You will need to do the following for Drupal to be able to find your classes:
 
   1. Add `registry_autoload[] = PSR-4` to your `my_module.info` file. This instructs Drupal to use Registry Autoload to find classes following a [PSR-4 structure](http://www.php-fig.org/psr/psr-4/).
@@ -79,7 +90,7 @@ RESTful 2.x no longer uses CTools for class discovery, it will use Registry Auto
 
 If your resource class is called `Articles` and it was moved to `my_module/src/resource/node/articles/v1/6` (and the corresponding namespace added) then the full name of your class is now `Drupal\my_module\resource\node\articles\v1\6\Articles`. Note how even if you have different `Article` classes, there is no risk of collision because the namespaces will be different.
 
-## 3. Adapt your resource to the new API
+## 4. Adapt your resource to the new API
 In RESTful 1.x all the logic was jammed in the resource class. That made it very easy for an implementor to override any piece of functionality for a given resource. In RESTful 2.x different classes are in charge of different functionality.
 
 There are 3 important layers of functionality (although most probably you don't need to worry about them)
@@ -147,10 +158,10 @@ Into:
 
 The `process_callbacks` should remain unchanged.
 
-## 4. API changes
+## 5. API changes
 There lots of internal methods that have been changed, renamed or deleted. Chances that your resource is using any of those are very slim, but still exist. If after making these changes you get PHP errors or error exceptions, check the examples to find the correct method in this new version.
 
-## 5. JSON API
+## 6. JSON API
 This is not a real change but a slight shift in direction. The new version of RESTful comes with an implementation of [JSON API](http://jsonapi.org). This is the recommended formatter for your output, and the one used in the video tutorial series.
 
 RESTful 2.x is focused to deliver the best experience when using the JSON API formatter, although it still supports the good old Simple JSON and offers the possibility to use your own formatter if needed.
