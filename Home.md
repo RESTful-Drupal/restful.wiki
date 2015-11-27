@@ -35,7 +35,7 @@ URL | Description
 
 #### Users
 * [Authenticating](3.-Authentication) to Drupal via REST
-* requesting the [current user](Obtaining-the-current-user) information
+* requesting the [current user](Obtaining-the-current-user) information ([also 1.x version](Obtaining-the-current-user-%5BRESTful-v1%5D))
 * [registering a new user](https://github.com/RESTful-Drupal/restful/issues/450#issuecomment-95833318)
 
 #### Entities
