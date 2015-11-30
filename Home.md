@@ -2,7 +2,9 @@ Welcome to the RESTful wiki!
 
 ## Learning RESTful
 
-* [Tutorials & blog posts](Tutorials & blog posts)
+* [Tutorials & blog posts (1.x)](Tutorials & blog posts (1.x))
+
+* [Tutorials & blog posts (2.x)](Tutorials & blog posts)
 
 ## How to upgrade to RESTful 2.x
 You can read on how to upgrade to RESTful 2.x [here](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
@@ -27,8 +29,8 @@ URL | Description
 
 ## Creating custom endpoints
 
-* [defining your own RESTful plugin](1.-Defining-your-own-RESTful-plugin-(1.x))
-* [defining the public fields](2.-Defining-the-public-fields-(1.x))
+* [defining your own RESTful plugin (1.x)](1.-Defining-your-own-RESTful-plugin-(1.x))
+* [defining the public fields (1.x)](2.-Defining-the-public-fields-(1.x))
 * [defining the endpoint's available routes (URLs)](Defining-the-endpoint's-available-routes-(URLs))
 
 ## Common scenarios & recipes
