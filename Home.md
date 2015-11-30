@@ -9,7 +9,10 @@ Welcome to the RESTful wiki!
 ## How to upgrade to RESTful 2.x
 You can read on how to upgrade to RESTful 2.x [here](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
 
-## [Endpoints provided out-of-the-box (1.x)](Endpoints provided out-of-the-box (1.x))
+## Endpoints provided out-of-the-box
+RESTful provides a number of endpoints out-of-the-box, and more are available in the supplied sub-modules.
+
+* [List of default endpoints (1.x)](Endpoints provided out-of-the-box (1.x)).
 
 ## Creating custom endpoints
 
