@@ -3,7 +3,6 @@ Welcome to the RESTful wiki!
 ## Learning RESTful
 
 * [Tutorials & blog posts (1.x)](Tutorials & blog posts (1.x))
-
 * [Tutorials & blog posts (2.x)](Tutorials & blog posts)
 
 ## How to upgrade to RESTful 2.x
