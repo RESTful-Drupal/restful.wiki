@@ -16,7 +16,9 @@ RESTful provides a number of endpoints out-of-the-box, and more are available in
 ## Creating custom endpoints
 
 * [defining your own RESTful plugin (1.x)](1.-Defining-your-own-RESTful-plugin-(1.x))
+* [defining your own RESTful plugin (2.x)](1.-Defining-your-own-RESTful-plugin)
 * [defining the public fields (1.x)](2.-Defining-the-public-fields-(1.x))
+* [defining the public fields (2.x)](2.-Defining-the-public-fields)
 * [defining the endpoint's available routes (URLs)](Defining-the-endpoint's-available-routes-(URLs))
 
 ## Common scenarios & recipes
