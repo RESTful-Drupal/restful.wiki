@@ -1,9 +1,9 @@
-Welcome to the RESTful wiki!
+Welcome to the RESTful wiki! RESTful v2.x is the current recommended version. The 1.x documentation has been retained for those still using that version, and to help those upgrading to 2.x to see what has changed.
 
 ## Learning RESTful
 
-* [Tutorials & blog posts (1.x)](Tutorials & blog posts (1.x))
 * [Tutorials & blog posts (2.x)](Tutorials & blog posts)
+* [Tutorials & blog posts (1.x)](Tutorials & blog posts (1.x))
 
 ## How to upgrade to RESTful 2.x
 You can read on how to upgrade to RESTful 2.x [here](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
