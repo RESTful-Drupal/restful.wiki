@@ -21,6 +21,14 @@ RESTful provides a number of endpoints out-of-the-box, and more are available in
 * [defining the public fields (2.x)](2.-Defining-the-public-fields)
 * [defining the endpoint's available routes (URLs)](Defining-the-endpoint's-available-routes-(URLs))
 
+## Data providers
+
+RESTful 2.x comes with numerous "data provider" classes. The data provider class abstracts the data access functionality from the resource class.
+
+* [List of data providers](list of data providers) available "out of the box".
+* creating a custom data provider [coming]
+* an example custom data provider: [access data from a secondary database](access data from a secondary database)
+
 ## Common scenarios & recipes
 
 #### Users
