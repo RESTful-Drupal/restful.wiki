@@ -26,6 +26,7 @@ RESTful provides a number of endpoints out-of-the-box, and more are available in
 RESTful 2.x comes with numerous "data provider" classes. The data provider class abstracts the data access functionality from the resource class.
 
 * [List of data providers](list of data providers) available "out of the box".
+* [assigning a different data provider](Assigning a different data provider) for your resource
 * [creating a custom data provider](Creating a custom data provider)
 * an example custom data provider: [access data from a secondary database](access data from a secondary database)
 
