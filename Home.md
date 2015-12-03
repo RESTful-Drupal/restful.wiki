@@ -8,20 +8,17 @@ Welcome to the RESTful wiki!
 ## How to upgrade to RESTful 2.x
 You can read on how to upgrade to RESTful 2.x [here](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
 
-## Endpoints provided out-of-the-box
-RESTful provides a number of endpoints out-of-the-box, and more are available in the supplied sub-modules.
+## Resource Endpoints
 
-* [List of default endpoints (1.x)](Endpoints provided out-of-the-box (1.x)).
+RESTful provides a number of resource endpoints out-of-the-box, and more are available in the supplied sub-modules. 
 
-## Creating custom endpoints
+* [List of default endpoints (1.x)](Endpoints provided out-of-the-box (1.x))
+* List of default endpoints (2.x) (coming)
 
-Version 2.x:
-* [defining your own RESTful resource plugin (2.x)](1.-Defining-your-own-RESTful-plugin)
-* [defining the public fields (2.x)](2.-Defining-the-public-fields)
+### Creating custom endpoints
 
-Version 1.x:
-* [defining your own RESTful plugin (1.x)](1.-Defining-your-own-RESTful-plugin-(1.x))
-* [defining the public fields (1.x)](2.-Defining-the-public-fields-(1.x))
+* [defining your own RESTful resource plugin (2.x)](1.-Defining-your-own-RESTful-plugin) — also see [1.x](1.-Defining-your-own-RESTful-plugin-(1.x))
+* [defining the public fields (2.x)](2.-Defining-the-public-fields) — also see [1.x](2.-Defining-the-public-fields-(1.x))
 
 Going deeper:
 * [defining the endpoint's available routes (URLs)](Defining-the-endpoint's-available-routes-(URLs))
