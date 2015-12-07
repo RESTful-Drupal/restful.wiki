@@ -1,11 +1,12 @@
 Most of the time upgrading from 1.x to 2.x will imply five different actions:
 
   1. Upgrade the Drupal module, and install v2's dependencies (plug, registry_autoload)
-  2. Move the CTools plugin definition to an annotation.
-  3. Place your new class in the PSR-4 route.
-  4. Adapt your resource class to the new API.
-  5. API changes.
-  6. JSON API (not really a change).
+  2. Upgrade the 'entity_validator' module, if using it.
+  3. Move the CTools plugin definition to an annotation.
+  4. Place your new class in the PSR-4 route.
+  5. Adapt your resource class to the new API.
+  6. API changes.
+  7. JSON API (not really a change).
 
 Most of the effort spent in the upgrade will happen in step three, but hopefully that will be easy to take.
 
@@ -21,7 +22,10 @@ If you get database errors after upgrading to v2 (e.g. `DatabaseSchemaObjectExis
 * directly in your database, delete the `field_data_refresh_token_reference` and `field_revision_refresh_token_reference` tables entirely (using, for example, phpMyAdmin, or Sequel Pro etc)
 * enable the RESTful module(s)
 
-## 2. From CTools to annotations
+## 2. Upgrade entity_validator module
+RESTful optionally integrates with the [entity_validator](https://www.drupal.org/project/entity_validator) module. If you're using this module, you will need to upgrade it to 2.x (like RESTful, Entity Validator also migrated from Ctools to Plug).
+
+## 3. From CTools to annotations
 RESTful 1.x and 2.x both use plugins to define the different resources. Plugins are just classes, that Drupal can discover, and that can be instantiated for you using a plugin manager. This principle has not changed from 1.x to 2.x, that means that you will still have a single plugin for every resource.
 
 Your plugin definition now will live along with your class implementation, instead of in a separate file, in what is called an [annotation](http://doctrine-common.readthedocs.org/en/latest/reference/annotations.html).
@@ -81,7 +85,7 @@ In RESTful 2.x there is no default values for your versions. The motivation for 
 
 This version introduces the concept of the data provider in the plugin definition. That means that all the options that control how to get the data from your backend, will probably live under the `dataProvider` key in your annotation. That includes the `entityType`, `bundles`, `range`, `idKey`, …
 
-## 3. Place your class in a PSR-4 route
+## 4. Place your class in a PSR-4 route
 RESTful 2.x no longer uses CTools for class discovery, it will use Registry Autoload (via the Plug dependency). You will need to do the following for Drupal to be able to find your classes:
 
   1. Add `registry_autoload[] = PSR-4` to your `my_module.info` file. This instructs Drupal to use Registry Autoload to find classes following a [PSR-4 structure](http://www.php-fig.org/psr/psr-4/).
@@ -90,7 +94,7 @@ RESTful 2.x no longer uses CTools for class discovery, it will use Registry Auto
 
 If your resource class is called `Articles` and it was moved to `my_module/src/resource/node/articles/v1/6` (and the corresponding namespace added) then the full name of your class is now `Drupal\my_module\resource\node\articles\v1\6\Articles`. Note how even if you have different `Article` classes, there is no risk of collision because the namespaces will be different.
 
-## 4. Adapt your resource to the new API
+## 5. Adapt your resource to the new API
 In RESTful 1.x all the logic was jammed in the resource class. That made it very easy for an implementor to override any piece of functionality for a given resource. In RESTful 2.x different classes are in charge of different functionality.
 
 There are 3 important layers of functionality (although most probably you don't need to worry about them)
@@ -158,10 +162,10 @@ Into:
 
 The `process_callbacks` should remain unchanged.
 
-## 5. API changes
+## 6. API changes
 There lots of internal methods that have been changed, renamed or deleted. Chances that your resource is using any of those are very slim, but still exist. If after making these changes you get PHP errors or error exceptions, check the examples to find the correct method in this new version.
 
-## 6. JSON API
+## 7. JSON API
 This is not a real change but a slight shift in direction. The new version of RESTful comes with an implementation of [JSON API](http://jsonapi.org). This is the recommended formatter for your output, and the one used in the video tutorial series.
 
 RESTful 2.x is focused to deliver the best experience when using the JSON API formatter, although it still supports the good old Simple JSON and offers the possibility to use your own formatter if needed.
