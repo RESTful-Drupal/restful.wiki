@@ -1,4 +1,4 @@
-Most of the time upgrading from 1.x to 2.x will imply five different actions:
+Upgrading from 1.x to 2.x will involve the following steps:
 
   1. Upgrade the Drupal module, and install v2's dependencies (plug, registry_autoload)
   2. Upgrade the 'entity_validator' module, if using it.
