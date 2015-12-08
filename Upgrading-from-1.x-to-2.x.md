@@ -162,6 +162,10 @@ Into:
 
 The `process_callbacks` should remain unchanged.
 
+### create_or_update_passthrough
+
+If you used `create_or_update_passthrough` in 1.x, check out the [documentation](https://github.com/RESTful-Drupal/restful/wiki/Specifying%20available%20HTTP%20methods%20for%20each%20field) on the new `methods` field descriptor.
+
 ## 6. API changes
 There lots of internal methods that have been changed, renamed or deleted. Chances that your resource is using any of those are very slim, but still exist. If after making these changes you get PHP errors or error exceptions, check the examples to find the correct method in this new version.
 
