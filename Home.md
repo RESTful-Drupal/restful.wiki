@@ -37,8 +37,11 @@ RESTful 2.x comes with numerous "data provider" classes. The data provider class
 * [List of data providers](list of data providers) available "out of the box".
 * [assigning a different data provider](Assigning a different data provider) for your resource
 * [creating a custom data provider](Creating a custom data provider)
-* an example custom data provider: [access data from a secondary database](access data from a secondary database)
-* another example custom data provider: [creating a URL alias lookup with DataProviderDbQuery](Look-up-a-URL-alias-mapping-with-DataProviderDbQuery)
+
+Example custom data providers:
+
+* [access data from a secondary database](access data from a secondary database)
+* [creating a URL alias lookup with DataProviderDbQuery](Look-up-a-URL-alias-mapping-with-DataProviderDbQuery)
 
 ## Common scenarios & recipes
 
