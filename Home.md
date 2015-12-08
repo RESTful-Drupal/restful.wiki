@@ -20,9 +20,12 @@ RESTful provides a number of resource endpoints out-of-the-box, and more are ava
 ### Creating custom endpoints
 
 * [defining your own RESTful resource plugin (2.x)](1.-Defining-your-own-RESTful-plugin) — also see [1.x](1.-Defining-your-own-RESTful-plugin-(1.x))
+
+### Public fields
+
 * [defining the public fields (2.x)](2.-Defining-the-public-fields) — also see [1.x](2.-Defining-the-public-fields-(1.x))
 * [Using process callbacks to modify field data](Using-process-callbacks-to-modify-field-data)
-* [Creating a URL alias lookup with DataProviderDbQuery](Look-up-a-URL-alias-mapping-with-DataProviderDbQuery)
+* [specifying available HTTP methods](Specifying available HTTP methods for each field) for each field (was `create_or_update_passthrough ` in 1.x)
 
 Going deeper:
 * [defining the endpoint's available routes (URLs)](Defining-the-endpoint's-available-routes-(URLs))
@@ -35,6 +38,7 @@ RESTful 2.x comes with numerous "data provider" classes. The data provider class
 * [assigning a different data provider](Assigning a different data provider) for your resource
 * [creating a custom data provider](Creating a custom data provider)
 * an example custom data provider: [access data from a secondary database](access data from a secondary database)
+* another example custom data provider: [creating a URL alias lookup with DataProviderDbQuery](Look-up-a-URL-alias-mapping-with-DataProviderDbQuery)
 
 ## Common scenarios & recipes
 
