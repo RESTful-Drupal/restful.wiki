@@ -34,7 +34,7 @@ Going deeper:
 
 RESTful 2.x comes with numerous "data provider" classes. The data provider class abstracts the data access functionality from the resource class.
 
-* [List of data providers](list of data providers) available "out of the box".
+* [List of data providers](List of data providers (2x)) available "out of the box".
 * [assigning a different data provider](Assigning a different data provider) for your resource
 * [creating a custom data provider](Creating a custom data provider)
 
