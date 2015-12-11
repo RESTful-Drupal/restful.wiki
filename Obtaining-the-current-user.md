@@ -1,4 +1,4 @@
-##### (Note: Updated 11 Dec 2015)
+##### (Note: Updated 11 Dec 2015, so that `users/me` works for both GET *and* OPTIONS requests.)
 
 It might sometimes be necessary to retrieve information about the currently authenticated user. This is not provided by RESTful out-of-the-box, but can be achieved by extending the `users` resource to respond to the special ID `me`. This will allow requests to the following example endpoints:
 
