@@ -1,3 +1,5 @@
+##### (Note: Updated 11 Dec 2015)
+
 It might sometimes be necessary to retrieve information about the currently authenticated user. This is not provided by RESTful out-of-the-box, but can be achieved by extending the `users` resource to respond to the special ID `me`. This will allow requests to the following example endpoints:
 
 * `api/v1.1/users/me`
@@ -45,7 +47,15 @@ use Drupal\restful\Plugin\resource\ResourceInterface;
  *   minorVersion = 1
  * )
  */
-class Users__1_1 extends \Drupal\restful\Plugin\resource\Users__1_0 implements ResourceInterface {
+class Users__1_1 extends Users__1_0 implements ResourceInterface {
+  /**
+   * {@inheritdoc}
+   */
+  public function process() {
+    $this->convertMeInPath();
+
+    return parent::process();
+  }
 
   /**
    * Replace any instances of 'me' in the $path with the authenticated user's
@@ -53,25 +63,25 @@ class Users__1_1 extends \Drupal\restful\Plugin\resource\Users__1_0 implements R
    *
    * See Drupal\restful\Plugin\resource\Resource::view()
    */
-  public function view($path) {
-    $account = $this->getAccount();
+  public function convertMeInPath() {
+    $path = $this->getPath();
     $ids = explode(static::IDS_SEPARATOR, $path);
-
     if (in_array('me', $ids)) {
+      $account = $this->getAccount();
+
       foreach ($ids as &$id) {
         if ($id === 'me') {
           $id = $account->uid;
         }
       }
-      $path = implode(static::IDS_SEPARATOR, $ids);
+
+      $this->setPath(implode(static::IDS_SEPARATOR, $ids));
     }
-    
-    return parent::view($path);
   }
 }
 ```
 
-In essence, it's a straight "photocopy" of the Users__1_0 resource provided by RESTful, except that we override the `view()` function where we replace any instances of `me` with the appropriate user UID.
+In essence, it's a straight "photocopy" of the Users__1_0 resource provided by RESTful, except that we override the `process()` function where we replace any instances of `me` with the appropriate user UID.
 
 Note that we cannot use `global $user;` since this user may not have authenticated using cookie-based authentication, but rather one of the other auth methods provided by RESTful. The `getAccount()` method is provided by RESTful so we can obtain the user object which was authenticated from the REST request no matter which of the available authentication methods was used.
 
