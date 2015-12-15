@@ -1,6 +1,6 @@
 RESTful abstracts the code that generates the final response output into response **formatters**.
 
-RESTful v2.x introduced a new default formatter, [JSON-API](http://jsonapi.org). There are numerous 3rd-party implementations of JSON-API for many API-consuming technologies e.g. Angular, Backbone, Ember (as well as iOS, Ruby, PHP etc). See http://jsonapi.org/implementations
+RESTful v2.x introduced a new default formatter, [JSON-API](http://jsonapi.org). There are numerous 3rd-party implementations of JSON-API for many API-consuming technologies e.g. Angular, Backbone, Ember (as well as iOS, Ruby, PHP etc). See http://jsonapi.org/implementations These implementations may provide a good head-start in consuming RESTful's JSON-API responses from your chosen front-end framework/language.
 
 #### Selecting a formatter
 
