@@ -10,6 +10,12 @@ RESTful v2.x is the current recommended version. The 1.x documentation has been 
 ## How to upgrade to RESTful 2.x
 You can read on how to upgrade to RESTful 2.x [here](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
 
+## The RESTful api: overview
+
+* [Consuming your API](https://github.com/RESTful-Drupal/restful/wiki/Consuming-your-API) e.g. from a Javascript framework
+* [Documenting your API](https://github.com/RESTful-Drupal/restful/wiki/Documenting-your-API)
+* [Using the API from within Drupal](https://github.com/RESTful-Drupal/restful/wiki/Using-the-API-within-Drupal)
+
 ## Resource Endpoints
 
 RESTful provides a number of resource endpoints out-of-the-box, and more are available in the supplied sub-modules. 
