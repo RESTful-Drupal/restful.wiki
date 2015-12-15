@@ -43,6 +43,10 @@ Example custom data providers:
 * [access data from a secondary database](access data from a secondary database)
 * [creating a URL alias lookup with DataProviderDbQuery](Look-up-a-URL-alias-mapping-with-DataProviderDbQuery)
 
+## Formatters
+
+* about [response formatters](About response formatters)
+
 ## Common scenarios & recipes
 
 #### Users
