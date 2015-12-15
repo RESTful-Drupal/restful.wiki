@@ -51,7 +51,7 @@ Example custom data providers:
 
 ## Formatters
 
-* about [response formatters](About response formatters)
+* about RESTful's [response formatters](About response formatters)
 
 ## Common scenarios & recipes
 
