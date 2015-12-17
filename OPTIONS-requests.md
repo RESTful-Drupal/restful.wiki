@@ -1,7 +1,7 @@
 `OPTIONS` requests are made in one of two ways:
 
 * deliberately by the client as a form of **resource discovery**
-* automatically by the browser—the so-called "preflight" OPTIONS request
+* automatically behind the scenes—the so-called "preflight" OPTIONS request
 
 ### Resource discovery
 
