@@ -16,7 +16,7 @@ jQuery.ajax({
 })
 ```
 
-The response will contain an element for each resource item that is available to this user. You could think of the `OPTIONS` request as a way to see the schema info of whatever data a `GET` request would return.
+The response will contain an array for each resource item that is available to this user. You could think of the `OPTIONS` request as a way to see the schema info of whatever data a `GET` request would return.
 
 Also, bear in mind that every particular instance of an entity returned in the `OPTIONS` response could have individual data added through custom discovery sections.
 
