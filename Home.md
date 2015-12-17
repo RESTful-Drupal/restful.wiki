@@ -36,6 +36,10 @@ RESTful provides a number of resource endpoints out-of-the-box, and more are ava
 Going deeper:
 * [defining the endpoint's available routes (URLs)](Defining-the-endpoint's-available-routes-(URLs))
 
+### OPTIONS and Resource discovery
+
+* about a resource's [OPTIONS request](OPTIONS requests)
+ 
 ## Data providers
 
 RESTful 2.x comes with numerous "data provider" classes. The data provider class abstracts the data access functionality from the resource class.
