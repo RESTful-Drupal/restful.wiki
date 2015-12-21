@@ -31,7 +31,7 @@ As with any 7.x-2.x RESTful plugin, the plugin is defined in the annotation. Her
 ```
 The main difference between this annotation and one for an entity endpoint is the `dataProvider` key. The two most important items are:
 * tableName - As the name implies, the name of the table you are querying.
-* idColumn - The column to which the values passed in the URL
+* idColumn - The column to which the values passed in the URL will be compared.
 
 In this case, we need to pass the clean URL and get the base URL, so we will be querying the `alias` column.
 
@@ -130,7 +130,7 @@ class URLAlias__1_0 extends ResourceDbQuery implements ResourceInterface {
 
 Querying the new `urlalias` endpoint with the following URL:
 
-    http://mysite/blogs/my-blog-title
+    http://mysite/api/urlalias/my-blog-title
 
 will generate the following JSON output:
 ```
