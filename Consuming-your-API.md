@@ -85,9 +85,10 @@ for an example using JSON API.
 Using a HTTP `GET` request on a resource's root URL will return information
 about that resource, in addition to the data itself.
 
-```shell
+```
 curl https://example.com/api/
-``
+```
+
 This will output all the available **latest** resources (of course, if you have
 enabled the "Discovery Resource" option). For example, if there are 3 different
 api version plugins for content type Article (1.0, 1.1, 2.0) it will display the
@@ -103,7 +104,7 @@ curl https://example.com/api?all=true
 The data results are stored in the `data` property of the JSON response, while
 the `self` and `next` objects contain information about the resource.
 
-```javascript
+```js
 {
   "data": [
     {
@@ -155,7 +156,7 @@ curl https://example.com/api/v1/articles/2?fields=id
 
 Returns:
 
-```javascript
+```js
 {
   "data": [{
     "id": "2",
@@ -172,7 +173,7 @@ Bear in mind that for entity based resources, only those fields with a
 `'property'` (matching to an entity property or a Field API field) can be used
 for filtering.
 
-```php
+```shell
 # Handler v1.0
 curl https://example.com/api/v1/articles?filter[label]=abc
 ```
