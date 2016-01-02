@@ -85,7 +85,7 @@ for an example using JSON API.
 Using a HTTP `GET` request on a resource's root URL will return information
 about that resource, in addition to the data itself.
 
-``` shell
+```shell
 curl https://example.com/api/
 ``
 This will output all the available **latest** resources (of course, if you have
@@ -96,7 +96,7 @@ latest only (2.0 in this case).
 If you want to display all the versions of all the resources declared add the
 query **?all=true** like this.
 
-``` shell
+```
 curl https://example.com/api?all=true
 ```
 
@@ -131,7 +131,7 @@ the `self` and `next` objects contain information about the resource.
 Using an HTTP `OPTIONS` request, you can return documentation about the
 resource.  To do so, make an OPTIONS request to the resource's root URL.
 
-```shell
+```
 curl -X OPTIONS -i https://example.com/api/v1.0/articles
 ```
 
@@ -148,7 +148,7 @@ returned.  Note that you can only return fields already being returned by
 `publicFields()`.  This is used, for example, if you have many fields
 in `publicFields()`, but your client only needs a few specific ones.
 
-```shell
+```
 # Handler v1.0
 curl https://example.com/api/v1/articles/2?fields=id
 ```
