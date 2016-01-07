@@ -9,3 +9,7 @@
       $query->leftJoin('users_roles', 'ur', 'users.uid = ur.uid');
       $query->condition('ur.rid', $rids, 'IN');
 ```
+
+#### Example URL
+
+http://example.com/api/v1.0/myusers?filter[roles]=1
