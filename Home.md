@@ -25,7 +25,7 @@ RESTful provides a number of resource endpoints out-of-the-box, and more are ava
 
 ### Creating custom endpoints
 
-* [defining your own RESTful resource plugin (2.x)](1.-Defining-your-own-RESTful-plugin) — also see [1.x](1.-Defining-your-own-RESTful-plugin-(1.x))
+* [defining your own RESTful resource plugin (2.x)](1.-Defining-your-own-RESTful-plugin-(2.x)) — also see [1.x](1.-Defining-your-own-RESTful-plugin-(1.x))
 
 ### Public fields
 
