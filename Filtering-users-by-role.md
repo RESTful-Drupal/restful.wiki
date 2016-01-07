@@ -12,4 +12,6 @@
 
 #### Example URL
 
+In this example URL, the custom resource endpoint is `myusers`.
+
 http://example.com/api/v1.0/myusers?filter[roles]=1
