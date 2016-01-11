@@ -23,6 +23,12 @@ RESTful provides a number of resource endpoints out-of-the-box, and more are ava
 * [List of default endpoints (1.x)](Endpoints provided out-of-the-box (1.x))
 * List of default endpoints (2.x) (coming)
 
+### Filtering, sorting and pagination
+
+* [filtering](Filtering-the-response)
+* [sorting](Sorting-the-response)
+* [pagination](Paginating-the-response)
+
 ### Creating custom endpoints
 
 * [defining your own RESTful resource plugin (2.x)](1.-Defining-your-own-RESTful-plugin-(2.x)) — also see [1.x](1.-Defining-your-own-RESTful-plugin-(1.x))
