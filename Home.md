@@ -33,7 +33,7 @@ RESTful provides a number of resource endpoints out-of-the-box, and more are ava
 
 Defining your own RESTful resource plugin.
 
-* [Overview](1.-OVERVIEW:-Defining-your-own-RESTful-plugin-(2.x))
+* [Overview](1.-OVERVIEW-Defining-your-own-RESTful-plugin-(2.x))
 * [Plugin definition properties](Plugin-definition-properties)
 
 Docs for [version 1.x](1.-Defining-your-own-RESTful-plugin-(1.x))
