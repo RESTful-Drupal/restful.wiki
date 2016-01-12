@@ -14,5 +14,9 @@ $ drush cc all
 RESTful requires that [entity.module](https://drupal.org/project/entity) be patched with https://drupal.org/node/2086225#comment-8768373.
 
 --
+#### Works on local but not on production?
+Do things work locally but do not when pushed to a production server? If your local filesystem is not case-sensitive (e.g. OS X with the default HFS+ filesystem), you might have capitalised one of the plugin folders incorrectly. e.g. spelling "Resources" as "resources". This will still work locally, but break on a filesystem which does not ignore capitalisation.
+
+--
 #### Did you increment your new resource's version number?
 If you're extending a resource that RESTful provides out-of-the-box (e.g. users) but you haven't incremented your version number, RESTful may not use your resource, instead using the default one. e.g. if you're extending RESTful's users v1.0, be sure to call yours users v1.1 or higher.
