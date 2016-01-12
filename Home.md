@@ -90,3 +90,7 @@ Example custom data providers:
 ## Frequently asked questions
 
 See the [FAQ](faq) section.
+
+## When things go wrong
+
+Check through [this list](When-things-go-wrong) to see if you've forgotten anything.
