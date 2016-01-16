@@ -1,5 +1,15 @@
 Process callbacks are covered in the [Basic field definitions](https://www.youtube.com/watch?v=Mpv5OmscTLY&list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5&index=5) video tutorial. However, this is a more realistic example of how they can be used to enhance field data.
 
+## Overview
+
+There are 3 ways to define a callback:
+  - String with a function name. Ex: `drupal_map_assoc`.
+  - An array containing an object and a method name of that object.
+    Ex: `array($this, 'format')`.
+  - An array containing any of the methods before and an array of
+    parameters to pass to the callback.
+    Ex: `array(array($this, 'processing'), array('param1', 2))`
+
 ## Use Case
 In this example, I have a [field collection](https://drupal.org/project/field_collection) named field_images that contains an image field (field_image) and three text fields. As part of my API output, I want to add the path to an image style derivative, instead of just using the main image URL that is stored in the image field. I'm also using the [S3FS module](https://drupal.org/project/s3fs) to store all of my images in an Amazon S3 bucket, so I need to generate the path to the image on S3.
 
