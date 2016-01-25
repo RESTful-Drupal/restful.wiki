@@ -23,22 +23,22 @@ Implementation:
 public function fieldRoleAccess(\EntityMetadataWrapper $property_wrapper, $op, \EntityMetadataWrapper $wrapper) {
   $account = $this->getUser();
   if (is_allowed_role($account)) {
-    return \RestfulInterface::ACCESS_GRANT;
+    return \RestfulInterface::ACCESS_ALLOW;
   }
   if (is_semi_trusted_role($account)) {
-    return \RestfulInterface::ACCESS_UNK;
+    return \RestfulInterface::ACCESS_IGNORE;
   }
   return \RestfulInterface::ACCESS_DENY;
 }
 
 public function fieldDomainAccess(\EntityMetadataWrapper $property_wrapper, $op, \EntityMetadataWrapper $wrapper, $access, $domain) {
-  if ($access == \RestfulInterface::ACCESS_UNK) {
-    return check_domain($this->getUser(), $domain) ? \RestfulInterface::ACCESS_GRANT : \RestfulInterface::ACCESS_DENY;
+  if ($access == \RestfulInterface::ACCESS_IGNORE) {
+    return check_domain($this->getUser(), $domain) ? \RestfulInterface::ACCESS_ALLOW : \RestfulInterface::ACCESS_DENY;
   }
   return $access;
 }
 ```
 
 Group A: DENY, DENY  
-Group B: UNK, GRANT | DENY  
+Group B: IGNORE, GRANT | DENY  
 Group C: GRANT, GRANT
