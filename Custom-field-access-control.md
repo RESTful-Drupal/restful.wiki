@@ -1,3 +1,5 @@
+**The following document is for RESTful version 1.x.**
+
 Public fields defined in an entity resource may specify one or more `access_callbacks` which determine whether the field should be exposed in the request response.
 
 _Note that resources which extend the `RestfulDataProviderDbQuery` class do not inherit this functionality._
