@@ -89,13 +89,6 @@ Example custom data providers:
 * [usage with Backbone.js](Usage-with-Backbone.js)
 * [usage with EmberJS](http://anthonygore.com/running-headless-drupal-7-javascript-application-framework/) (3-part series)
 
-#### Real Apps/Websites using RESTful module
-**[ManyStories webportal](http://manystoriesoneheart.gr/)**
- - Using restful 7.x-2.x version of the module.
- - [Docs for the RESTful API](http://docs.manystoriesoneheart.gr/en/latest/restapi/)
- - [RESTful endpoint](http://manystoriesoneheart.gr/api)
- - [Source code (site specific)](https://github.com/manystories/manystories/tree/7.x-1.x/sites/all/modules/custom/manystories_rest)
-
 ## Edge cases
 
 * working with "old-school" modules that directly add data to an entity (e.g. in node_load)? Read what do to [when a property isn't available](When a property isn't available).
