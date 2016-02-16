@@ -22,5 +22,5 @@ Do things work locally but do not when pushed to a production server? If your lo
 If you're extending a resource that RESTful provides out-of-the-box (e.g. users) but you haven't incremented your version number, RESTful may not use your resource, instead using the default one. e.g. if you're extending RESTful's users v1.0, be sure to call yours users v1.1 or higher.
 
 --
-#### Unable to authenticate with tokens from a different domain (using CORS)?
+#### Getting unexpected `401`'s when authenticating with tokens from a different domain (using CORS)?
 If you are attempting to authenticate using the token auth resource in conjunction with CORS (i.e. from another domain) there is a known issue you should be aware of. See [A warning regarding CORS and authenticated resources](https://github.com/RESTful-Drupal/restful/wiki/OPTIONS-requests#a-warning-regarding-cors-and-authenticated-resources) for more.
