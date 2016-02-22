@@ -74,6 +74,9 @@ Example custom data providers:
 
 ## Common scenarios & recipes
 
+#### Commonly required
+* supporting client-side [auto-complete](Auto-complete)
+
 #### Users
 * requesting the [current user](Obtaining-the-current-user) information ([also 1.x version](Obtaining-the-current-user-%5BRESTful-v1%5D))
 * [registering a new user](https://github.com/RESTful-Drupal/restful/issues/450#issuecomment-95833318)
