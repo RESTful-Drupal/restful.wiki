@@ -1,5 +1,7 @@
 This is a sample implementation of auto-complete, using RESTful on the back end, and Angular on the client side, shared by [@adam-s](https://github.com/adam-s).
 
+The complete server code is at https://github.com/adam-s/954live/tree/master/livesource/src/Plugin/resource/livesearch and the complete client side code is at https://github.com/adam-s/954live/tree/master/livesearch.
+
 ---
 
 My solution was to use a filter on the 'name' public field with an operator 'CONTAINS' and to make sure things didn't get crazy, added a 'range' of 10.
