@@ -63,6 +63,7 @@ Example custom data providers:
 
 * [access data from a secondary database](access data from a secondary database)
 * [creating a URL alias lookup with DataProviderDbQuery](Look-up-a-URL-alias-mapping-with-DataProviderDbQuery)
+* [access published *and* unpublished nodes](Access-unpublished-nodes)
 
 ## Formatters
 
