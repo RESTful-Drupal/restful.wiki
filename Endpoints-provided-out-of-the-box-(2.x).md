@@ -9,6 +9,7 @@ api/file-upload | file upload wrapped with RESTful
 api/session/token | Export the CSRF token unique for each user (cookie authentication)
 
 RESTful example sub-module
+
 URL | Description
 :------------- | :-------------
 api/v2.1/articles | View a list of articles
@@ -16,6 +17,7 @@ api/v1.0/variables | View a list of all site variables
 api/v1.0/tags | View a list of tags
 
 Token Authentication sub-module
+
 URL | Description
 :------------- | :-------------
 api/refresh-token | Refresh the authentication token
