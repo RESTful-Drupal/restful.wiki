@@ -1,6 +1,8 @@
+This page content is specific to 2.x.
+
 Process callbacks are covered in the [Basic field definitions](https://www.youtube.com/watch?v=Mpv5OmscTLY&list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5&index=5) video tutorial. However, this is a more realistic example of how they can be used to enhance field data.
 
-In 2.x, `$processCallbacks` is defined in class `ResourceFieldBase`, and described as: "An array of callbacks to perform on the returned value, or an array with the object and method." Note that `$accessCallbacks` are also defined in that class.
+`$processCallbacks` is defined in class `ResourceFieldBase`, and described as: "An array of callbacks to perform on the returned value, or an array with the object and method." Note that `$accessCallbacks` are also defined in that class.
 
 ## Overview
 
