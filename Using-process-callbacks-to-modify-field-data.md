@@ -16,6 +16,7 @@ In this example, I have a [field collection](https://drupal.org/project/field_co
 ## Callback Definition
 To define my callback, I use the `process_callbacks` key in the field definition array for my field in the publicFields() method in my class:
 
+```php
     class Images__1_0 extends ResourceEntity {
 
       /**
@@ -33,6 +34,7 @@ To define my callback, I use the `process_callbacks` key in the field definition
 
         return $public_fields;
       }
+```
 
 This function call also be a standard Drupal (or PHP) function:
 
