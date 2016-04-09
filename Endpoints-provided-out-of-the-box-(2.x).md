@@ -2,11 +2,11 @@ The RESTful module and the RESTful example modules provide the following endpoin
 
 URL | Description
 :------------- | :-------------
-api | API discovery
-api/v1.0/users | export the "User" entity
-api/login | login a user and return a JSON along with the authentication cookie
-api/file-upload | file upload wrapped with RESTful
-api/session/token | Export the CSRF token unique for each user (cookie authentication)
+api | API discovery: View a list of all API endpoints and resources
+api/v1.0/users | View all users
+api/login | Login a user and return a JSON along with the authentication cookie
+api/file-upload | Upload a file wrapped with RESTful
+api/session/token | Get the CSRF token, which is unique for each user (cookie authentication)
 
 RESTful example sub-module
 
