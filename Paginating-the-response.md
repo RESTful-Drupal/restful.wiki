@@ -5,7 +5,7 @@
 Use the keyword 'page', and set it equal to the page number (as an integer). Example:
 
 ```
-api/[resource-name]?page=[int]
+api/[resource-name]?page=2
 ```
 
 ## Offsets (result numbers)
