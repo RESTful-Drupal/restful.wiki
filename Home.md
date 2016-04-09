@@ -7,9 +7,6 @@ RESTful v2.x is the current recommended version. The 1.x documentation has been 
 * [Tutorials & blog posts (2.x)](Tutorials & blog posts)
 * [Tutorials & blog posts (1.x)](Tutorials & blog posts (1.x))
 
-## How to upgrade to RESTful 2.x
-Read [Upgrading from 1.x to 2.x](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
-
 ## The RESTful api: overview
 
 * [Consuming your API](https://github.com/RESTful-Drupal/restful/wiki/Consuming-your-API) e.g. from a Javascript framework
@@ -21,7 +18,7 @@ Read [Upgrading from 1.x to 2.x](https://github.com/RESTful-Drupal/restful/wiki/
 Defining your own RESTful resource plugin.
 
 * [Defining a resource plugin (1.x)](1.1. Defining a resource plugin (1.x))
-* [Defining a resource plugin (1.x)](1.2. Defining a resource plugin (2.x))
+* [Defining a resource plugin (2.x)](1.2. Defining a resource plugin (2.x))
 * [Resource plugin definition properties](Resource-plugin-definition-properties)
 
 ### Filtering, sorting and pagination
@@ -64,6 +61,9 @@ Example custom data providers:
 ## Authentication
 
 * [Authenticating](3.-Authentication) with Drupal via REST
+
+## How to upgrade to RESTful 2.x
+Read [Upgrading from 1.x to 2.x](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
 
 ## Common scenarios & recipes
 
