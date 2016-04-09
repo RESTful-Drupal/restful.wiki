@@ -38,18 +38,21 @@ To define my callback, I use the `process_callbacks` key in the field definition
 
 This function call also be a standard Drupal (or PHP) function:
 
+```php
         $public_fields['image'] = array( 
           'property' => 'field_image',
           'process_callbacks' => array(
             'strip_tags'
           )
         );
+```
 
 which would not require the following step of defining a custom function.
 
 ## Callback Function
 Since I've defined a custom callback function, I now need to create that function. I just do it as another public function in my class.
 
+```php
       /**
        * Adds URL for image style derivative.
        *
@@ -67,12 +70,14 @@ Since I've defined a custom callback function, I now need to create that functio
         $image['derivative_uri'] = $derivative_uri;
         return $image;
       }
+```
 
 In this case, all I do is use the path of the original image (`$image['uri']`) to get the path to the derivative image with [image_style_path()](https://api.drupal.org/api/drupal/modules%21image%21image.module/function/image_style_path/7), and add it to the $image array.
 
 ## Rendered Output
 Then, when including my `images` element in the URL (see video tutorial [8. Resource composition](https://www.youtube.com/watch?v=ND8YL76DJ3U&index=10&list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5) for details), the `included` array in the JSON output will look like this:
 
+```php
        {
           "type": "images",
           "id": "38782",
@@ -99,3 +104,4 @@ Then, when including my `images` element in the URL (see video tutorial [8. Reso
               "derivative_uri": "http://mybucket.s3.amazonaws.com/styles/blog_list_image/s3/images/my_image_name.JPG"
             }
           },
+```
