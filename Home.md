@@ -20,8 +20,8 @@ Read [Upgrading from 1.x to 2.x](https://github.com/RESTful-Drupal/restful/wiki/
 
 RESTful provides a number of resource endpoints out-of-the-box, and more are available in the supplied sub-modules. 
 
-* [List of default endpoints (1.x)](Endpoints provided out-of-the-box (1.x))
-* List of default endpoints (2.x) (coming)
+* [Default Endpoints (1.x)](5.1. Default Endpoints (1.x))
+* [Default Endpoints (2.x)](5.2. Default Endpoints (2.x))
 
 ### Filtering, sorting and pagination
 
