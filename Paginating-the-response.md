@@ -13,6 +13,6 @@ api/[resource-name]?page=[int]
 Use the keyword 'offset', and set it equal to the result number (as an integer) that you'd like the result set to start with. Example:
 
 ```
-offset=50
+api/[resource-name]?offset=50
 ```
 
