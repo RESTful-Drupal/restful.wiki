@@ -19,7 +19,7 @@ Defining your own RESTful resource plugin.
 
 * [Defining a resource plugin (1.x)](1.1. Defining a resource plugin (1.x))
 * [Defining a resource plugin (2.x)](1.2. Defining a resource plugin (2.x))
-* [Resource plugin definition properties](Resource-plugin-definition-properties)
+* [Resource plugin definition properties (for 2.x)](Resource-plugin-definition-properties)
 
 ### Filtering, sorting and pagination
 
