@@ -13,7 +13,7 @@ GET http://drupalsite.com/api/v1.0/myresource/5,34
 
 These default routes are defined in `controllersInfo()` in the `RestfulBase` class in 1.x, and the `Resource` class in 2.x, and can be overridden in your own resource class if needed.
 
-The base class:
+The method definition in 1.x:
 
 ```php
   /**
@@ -43,6 +43,32 @@ The base class:
         \RestfulInterface::PUT => 'replace',
         \RestfulInterface::PATCH => 'update',
         \RestfulInterface::DELETE => 'remove',
+      ),
+    );
+  }
+```
+
+The method definition in 2.x:
+
+```php
+  public function controllersInfo() {
+    return array(
+      '' => array(
+        // GET returns a list of entities.
+        RequestInterface::METHOD_GET => 'index',
+        RequestInterface::METHOD_HEAD => 'index',
+        // POST.
+        RequestInterface::METHOD_POST => 'create',
+        RequestInterface::METHOD_OPTIONS => 'discover',
+      ),
+      // We don't know what the ID looks like, assume that everything is the ID.
+      '^.*$' => array(
+        RequestInterface::METHOD_GET => 'view',
+        RequestInterface::METHOD_HEAD => 'view',
+        RequestInterface::METHOD_PUT => 'replace',
+        RequestInterface::METHOD_PATCH => 'update',
+        RequestInterface::METHOD_DELETE => 'remove',
+        RequestInterface::METHOD_OPTIONS => 'discover',
       ),
     );
   }
