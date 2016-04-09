@@ -8,7 +8,7 @@ RESTful v2.x is the current recommended version. The 1.x documentation has been 
 * [Tutorials & blog posts (1.x)](Tutorials & blog posts (1.x))
 
 ## How to upgrade to RESTful 2.x
-You can read on how to upgrade to RESTful 2.x [here](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
+Read [Upgrading from 1.x to 2.x](https://github.com/RESTful-Drupal/restful/wiki/Upgrading-from-1.x-to-2.x).
 
 ## The RESTful api: overview
 
