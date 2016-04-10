@@ -1,1 +1,1 @@
-This page has moved to [4. Consuming your API]
+This page has moved to [4. Consuming your API](4. Consuming your API)
