@@ -1,0 +1,1 @@
+This page has moved to [4. Consuming your API]
