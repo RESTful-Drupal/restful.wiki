@@ -40,7 +40,7 @@ To define my callback, I use the `process_callbacks` key in the field definition
       }
 ```
 
-This function call also be a standard Drupal (or PHP) function:
+This function call can also be a standard Drupal (or PHP) function:
 
 ```php
         $public_fields['image'] = array( 
