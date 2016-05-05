@@ -20,9 +20,11 @@ $handler = restful()
   ->getResourceManager()
   ->getPlugin('pictures:1.0');
 
-$result = restful()
+$get_result = restful()
   ->getFormatterManager()
   ->format($handler->doGet());
+
+$result = json_decode($get_result);
 ```
 
 ## Read Contexts
