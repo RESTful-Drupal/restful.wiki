@@ -12,6 +12,19 @@ make a request, which will operate the resource.
 
 The request itself can be customized by passing in an array of key/value pairs.
 
+For example:
+
+```php
+
+$handler = restful()
+  ->getResourceManager()
+  ->getPlugin('pictures:1.0');
+
+$result = restful()
+  ->getFormatterManager()
+  ->format($handler->doGet('', []));
+```
+
 ## Read Contexts
 The following keys apply to read contexts, in which you are using the `get`
 method to return results from a resource.
