@@ -22,7 +22,7 @@ $handler = restful()
 
 $result = restful()
   ->getFormatterManager()
-  ->format($handler->doGet('', []));
+  ->format($handler->doGet());
 ```
 
 ## Read Contexts
