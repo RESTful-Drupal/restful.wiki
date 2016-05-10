@@ -72,7 +72,7 @@ Read [Upgrading from 1.x to 2.x](https://github.com/RESTful-Drupal/restful/wiki/
 
 #### Users
 * requesting the [current user](Obtaining-the-current-user) information ([also 1.x version](Obtaining-the-current-user-%5BRESTful-v1%5D))
-* [registering a new user](https://github.com/RESTful-Drupal/restful/issues/450#issuecomment-95833318)
+* [registering a new user](https://github.com/RESTful-Drupal/restful/issues/450#issuecomment-218067258)
 * [filtering users by role](Filtering-users-by-role)
 
 #### Entities
