@@ -78,7 +78,7 @@ Read [Upgrading from 1.x to 2.x](https://github.com/RESTful-Drupal/restful/wiki/
 #### Entities
 * [saving an entity](Saving-an-entity-back-to-Drupal) back to Drupal
 * using Drupal core's block visibility to [return entities visible at a specified path](Using-block-visibility)
-* [Filter on taxonomy term name, instead of term ID](Filter-on-term-name)
+* [Filter on taxonomy term name, instead of term ID](9.4.-Filter-on-term-name)
 * [custom field access control](Custom-field-access-control)
 
 #### Client-side Frameworks
