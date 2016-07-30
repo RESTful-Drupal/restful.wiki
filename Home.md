@@ -33,6 +33,9 @@ Defining your own RESTful resource plugin.
 * [Using process callbacks to modify field data](Using-process-callbacks-to-modify-field-data)
 * [specifying available HTTP methods](Specifying available HTTP methods for each field) for each field (was `create_or_update_passthrough ` in 1.x)
 
+Relationships:
+* [adding related resource data](Adding-related-resource-data)
+
 Going deeper:
 * [defining the endpoint's available routes (URLs)](Defining-the-endpoint's-available-routes-(URLs))
 
