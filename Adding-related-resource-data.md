@@ -1,5 +1,7 @@
 You can send related resource data along with the original resource. For example, you may wish to send a specific node, along with all its comments, all in the one JSON response. 
 
+The following discussion assumes the use of RESTful's JSON API formatter, but other formatters are also capable of including related resource data.
+
 RESTful follows the JSON API specification for how to format related resource data: http://jsonapi.org/format/#fetching-includes
 
 ## Adding a public field for a resource relationship
