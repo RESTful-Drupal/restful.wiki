@@ -1,6 +1,6 @@
 (The following is also covered in a blog post at [Creating a RESTful API URL Alias Lookup in Drupal](http://www.smgaweb.com/blog/creating-restful-api-url-alias-lookup-drupal))
 
-As detailed [here](https://github.com/RESTful-Drupal/restful/wiki/Creating%20a%20custom%20data%20provider), you can create custom data providers as API endpoints. A perfect example of this is the standard url alias mapping that is provided in Drupal core with the Path module; the entity is accessed via a clean URL (e.g. /blogs/my/blog/title), the mapping to the base node/nid value is obtained by querying the url_alias table, and the base URL is used to load the entity itself. This is a functionality not made available in RESTful out of the box, so it has to be created.
+As detailed [here](https://github.com/RESTful-Drupal/restful/wiki/7.4.-Creating-a-custom-data-provider), you can create custom data providers as API endpoints. A perfect example of this is the standard url alias mapping that is provided in Drupal core with the Path module; the entity is accessed via a clean URL (e.g. /blogs/my/blog/title), the mapping to the base node/nid value is obtained by querying the url_alias table, and the base URL is used to load the entity itself. This is a functionality not made available in RESTful out of the box, so it has to be created.
 
 ## Annotation
 
