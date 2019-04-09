@@ -23,9 +23,9 @@ Defining your own RESTful resource plugin.
 
 ### Filtering, sorting and pagination
 
-* [filtering](Filtering-the-response)
-* [sorting](Sorting-the-response)
-* [pagination](Paginating-the-response)
+* [filtering](../6.1.-Filtering-the-response)
+* [sorting](../6.2.-Sorting-the-response)
+* [pagination](../6.3.-Paginating-the-response)
 
 ### Public fields
 
