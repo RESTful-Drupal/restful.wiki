@@ -18,6 +18,21 @@ There are two provided public field types for implementing related resources. Wh
 
 If your resource is for an entity which has a relationship to another entity, such as a node's author (from $node->uid), use `\Drupal\restful\Plugin\resource\Field\ResourceFieldEntityReference`.
 
+An example (that requires a collections:1.0 resource to have already been defined):
+```
+use Drupal\restful\Plugin\resource\Field\ResourceFieldEntityReference;
+...
+$public_fields['collection'] => array(
+  'property' => 'field_collection',
+  'class' => '\Drupal\restful\Plugin\resource\Field\ResourceFieldEntityReference',
+  'resource' => array(
+    'name' => 'collections',
+    'majorVersion' => 1,
+    'minorVersion' => 0,
+  ),
+),
+```
+
 Search the tests and sample resources included with RESTful for sample code using `ResourceFieldEntityReference`.
 
 ### Custom relationship
